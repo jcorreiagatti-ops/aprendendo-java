@@ -1,4 +1,4 @@
-package poo.nivel_01_primeiros_passos;
+package poo.nivel_02_condicionais;
 import java.util.Scanner;
 
 public class Exercicio04 {
