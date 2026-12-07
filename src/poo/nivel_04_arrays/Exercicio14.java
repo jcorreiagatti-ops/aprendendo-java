@@ -14,13 +14,10 @@ public class Exercicio14 {
             numeros[i] = array.nextInt();
         }
 
-        for (int i = 0; i < numeros.length; i++) {
-
-            if (numeros[i] > maior) {
-                maior = numeros[i];
+        for (int num: numeros)
+            if (num > maior) {
+                maior = num;
             }
-
-        }
 
         System.out.println("Maior Número: " + maior);
         array.close();
