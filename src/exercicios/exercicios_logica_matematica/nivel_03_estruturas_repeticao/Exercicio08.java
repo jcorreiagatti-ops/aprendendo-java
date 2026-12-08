@@ -1,4 +1,4 @@
-package poo.nivel_03_estruturas_repeticao;
+package exercicios.exercicios_logica_matematica.nivel_03_estruturas_repeticao;
 import java.util.Scanner;
 
 public class Exercicio08 {

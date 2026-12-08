@@ -1,4 +1,4 @@
-package poo.nivel_02_condicionais;
+package exercicios.exercicios_logica_matematica.nivel_02_condicionais;
 import java.util.Scanner;
 
 public class Exercicio06 {

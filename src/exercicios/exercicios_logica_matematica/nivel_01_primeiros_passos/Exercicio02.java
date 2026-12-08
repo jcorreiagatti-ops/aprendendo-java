@@ -1,4 +1,4 @@
-package poo.nivel_01_primeiros_passos;
+package exercicios.exercicios_logica_matematica.nivel_01_primeiros_passos;
 import java.util.Scanner;
 
 public class Exercicio02 {
