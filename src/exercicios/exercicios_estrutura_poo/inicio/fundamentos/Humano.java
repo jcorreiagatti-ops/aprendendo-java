@@ -1,4 +1,4 @@
-package exercicios.exercicios_estrutura_poo.inicio;
+package exercicios.exercicios_estrutura_poo.inicio.fundamentos;
 
 public class Humano extends SerVivo{
     public Humano() {
