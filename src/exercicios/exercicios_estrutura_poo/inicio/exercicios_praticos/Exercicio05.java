@@ -6,6 +6,20 @@ public class Exercicio05 {
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("Digite uma nota de 0 a 10: ");
-        double nota = scanner.nextInt();
+        double nota = scanner.nextDouble();
+
+        if (nota >= 0 && nota <= 10) {
+            if (nota >= 7) {
+                System.out.println("Aprovado!!");
+            } else if (nota >= 5) {
+                System.out.println("Recuperação!!");
+            } else {
+                System.out.println("Reprovado!!");
+            }
+        } else {
+            System.out.println("❌Nota Inválida❌");
+        }
+
+        scanner.close();
     }
 }
