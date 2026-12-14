@@ -1,5 +1,4 @@
-package poo.nivel_04_arrays;
-import java.util.Arrays;
+package exercicios.exercicios_logica_matematica.nivel_04_arrays;
 import java.util.Scanner;
 
 public class Exercicio12 {
