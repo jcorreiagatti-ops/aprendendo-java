@@ -1,4 +1,4 @@
-package poo.nivel_04_arrays;
+package exercicios.exercicios_logica_matematica.nivel_04_arrays;
 
 public class Exercicio11 {
     public static void main(String[] args) {

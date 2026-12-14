@@ -1,5 +1,4 @@
-package poo.nivel_02_condicionais;
-import org.w3c.dom.ls.LSOutput;
+package exercicios.exercicios_logica_matematica.nivel_02_condicionais;
 
 import java.util.Scanner;
 
