@@ -6,10 +6,11 @@ public class Exercicio01 {
     String curso = "DS-AMS";
 
     public static void main(String[] args) {
-        Exercicio01 nome = new Exercicio01();
-        Exercicio01 idade = new Exercicio01();
-        Exercicio01 curso = new Exercicio01();
+        Exercicio01 pessoa = new Exercicio01();
+
         System.out.println("Olá, JAVA");
-        System.out.println( nome.nome + idade.idade + curso.curso);
+        System.out.println("Nome: " + pessoa.nome );
+        System.out.println("Idade: " + pessoa.idade );
+        System.out.println("Curso: " + pessoa.curso);
     }
 }
